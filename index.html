@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Neha C P – MCA Student & Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f2f6f7;--surface:#ffffff;--ink:#13222b;--muted:#51636d;--line:#d3dee2;
+  --teal:#0e6b6b;--teal-soft:#d6eceb;--amber:#e3a21a;--amber-soft:#fbeccb;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1a20;--surface:#17252d;--ink:#e8f0f2;--muted:#9bb0b8;--line:#2a3d47;
+  --teal:#5cc7c3;--teal-soft:#16393b;--amber:#f0b73c;--amber-soft:#3d3014;}}
+:root[data-theme="dark"]{
+  --bg:#0f1a20;--surface:#17252d;--ink:#e8f0f2;--muted:#9bb0b8;--line:#2a3d47;
+  --teal:#5cc7c3;--teal-soft:#16393b;--amber:#f0b73c;--amber-soft:#3d3014}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0}
+h2{font-size:1.75rem;font-weight:700;margin-bottom:1.25rem}
+section{padding:3.25rem 0;border-top:1px solid var(--line)}
+header.top{padding:1.1rem 0}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.logo{font:800 1.15rem var(--display);color:var(--ink);text-decoration:none}
+nav{display:flex;gap:1.1rem;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.98rem}
+nav a:hover{color:var(--teal)}
+/* hero */
+.hero{padding:2.5rem 0 4rem}
+.hero h1{font-size:clamp(2.6rem,8vw,4.6rem);font-weight:800;letter-spacing:-.02em}
+.role{font:500 1.25rem var(--display);color:var(--teal);margin:.6rem 0 1rem}
+.lede{color:var(--muted);max-width:34rem;margin:0 0 1.5rem}
+.btns{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.2rem;border-radius:.6rem;font-weight:700;text-decoration:none;border:2px solid var(--teal)}
+.btn.main{background:var(--teal);color:var(--bg)}
+.btn.alt{color:var(--teal)}
+.btn:hover{transform:translateY(-2px)}
+.btn{transition:transform .15s}
+/* about */
+.about p{max-width:42rem;margin:0}
+/* project */
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:1rem;padding:1.5rem}
+.proj h3{font-size:1.5rem;margin-bottom:.4rem}
+.proj ul{padding-left:1.2rem;margin:1rem 0}
+.proj li{margin:.35rem 0}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0;list-style:none}
+.chips li{margin:0;padding:.3rem .8rem;border-radius:2rem;background:var(--teal-soft);color:var(--teal);font-weight:700;font-size:.92rem}
+.stack-label{font-weight:700;margin:1.2rem 0 .5rem}
+/* skills + lists */
+.cols{display:grid;gap:1.5rem}
+@media(min-width:48rem){.cols{grid-template-columns:1fr 1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:1rem;padding:1.25rem 1.4rem}
+.card h3{font-size:1.15rem;margin-bottom:.8rem}
+.item{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:0;padding-top:0}
+.item strong{display:block;line-height:1.35}
+.item span{color:var(--muted);font-size:.95rem}
+.item time{font-weight:700;color:var(--teal);white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 .6rem;list-style:none}
+.tags li{padding:.3rem .8rem;border:1.5px solid var(--line);border-radius:.5rem;font-weight:500;font-size:.95rem}
+.sub{color:var(--muted);font-size:.92rem;margin:.9rem 0 .4rem;font-weight:700}
+/* contact */
+.contact p{max-width:36rem;color:var(--muted);margin:0 0 1.2rem}
+footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top">Neha C P</a>
+  <nav aria-label="Sections"><a href="#project">Project</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Neha C P</h1>
+      <p class="role">MCA student · Python &amp; Django developer</p>
+      <p class="lede">I’m a detail-oriented fresher in Kannur, looking for an entry-level role where I can apply my technical and office skills and help an organization run efficiently.</p>
+      <div class="btns">
+        <a class="btn main" href="#contact">Get in touch</a>
+        <a class="btn alt" href="#project">See my project</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="about" class="about"><div class="wrap">
+  <h2>About me</h2>
+  <p>I’m pursuing a Master of Computer Applications at Kannur University, after a BA in English and a diploma in hardware and networking from ITI. That mix gives me solid communication skills alongside hands-on technical ones: Python, JavaScript, HTML, Microsoft Office, data entry, and Windows and server installation.</p>
+</div></section>
+
+<section id="project"><div class="wrap">
+  <h2>Project</h2>
+  <article class="proj">
+    <h3>Study Planner and Procrastination Tracker</h3>
+    <p>A web-based study planner built with Python and Django.</p>
+    <ul>
+      <li>Generates personalized study timetables based on exam dates and topic priorities.</li>
+      <li>Tracks study sessions and topic completion.</li>
+      <li>Records reasons for delayed and missed study sessions.</li>
+      <li>Provides analytics and reports to monitor study progress.</li>
+    </ul>
+    <p class="stack-label">Technologies used</p>
+    <ul class="chips">
+      <li>Python</li><li>Django</li><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li><li>Chart.js</li>
+    </ul>
+  </article>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>Technical</h3>
+      <p class="sub" style="margin-top:0">Programming</p>
+      <ul class="tags"><li>Python</li><li>JavaScript</li><li>HTML 5</li></ul>
+      <p class="sub">Office &amp; systems</p>
+      <ul class="tags"><li>Microsoft Office</li><li>Data entry</li><li>Windows &amp; Server installation</li></ul>
+    </div>
+    <div class="card">
+      <h3>Soft skills and languages</h3>
+      <p class="sub" style="margin-top:0">Soft skills</p>
+      <ul class="tags"><li>Communication</li><li>Teamwork</li></ul>
+      <p class="sub">Languages</p>
+      <ul class="tags"><li>English</li><li>Malayalam</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="credentials"><div class="wrap">
+  <h2>Certifications and education</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>Certifications</h3>
+      <div class="item"><div><strong>IBM AI Developer Professional Certificate</strong><span>IBM, via Coursera</span></div><time>2026</time></div>
+      <div class="item"><div><strong>Google AI Professional Certificate</strong><span>Google, via Coursera</span></div><time>2026</time></div>
+      <div class="item"><div><strong>Hardware, OS, Networking, Server (OJT)</strong><span>Keltron Knowledge Centre (14 days)</span></div><time>2025</time></div>
+      <div class="item"><div><strong>Data Entry and Office Automation</strong><span>LBS Centre for Science and Technology</span></div><time>2018</time></div>
+    </div>
+    <div class="card">
+      <h3>Education</h3>
+      <div class="item"><div><strong>Master of Computer Applications</strong><span>Kannur University Campus – ITEC Palayad</span></div><time>Pursuing</time></div>
+      <div class="item"><div><strong>Bachelor of Arts in English</strong><span>Kannur University – Chinmaya Arts and Science College</span></div><time>2023</time></div>
+      <div class="item"><div><strong>ICT System Maintenance</strong><span>Govt ITI for Women, Kannur</span></div><time>2025</time></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p>I’m open to entry-level roles in IT support, administration and development. Email is the quickest way to reach me.</p>
+  <div class="btns">
+    <a class="btn main" href="mailto:nehacpneha@gmail.com">nehacpneha@gmail.com</a>
+    <a class="btn alt" href="tel:+919037317704">+91 9037317704</a>
+    <a class="btn alt" href="https://www.linkedin.com/in/neha-c-p-a3a99a355?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Neha C P · Kannur, Kerala</div></footer>
+
+</body>
+</html>
